@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>有数 · 宜宾学院教务自动同步扩展（零服务器版）</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f5f7; color: #1d1d1f; }
+    .wrap { max-width: 720px; margin: 44px auto; padding: 0 20px 60px; }
+    .badge { display: inline-flex; padding: 6px 12px; border-radius: 999px; background: #e8f5e9; color: #1e8e3e; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+    .card { background: #fff; border-radius: 26px; padding: 36px; box-shadow: 0 14px 36px rgba(0,0,0,0.06); }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    .sub { color: #6e6e73; margin: 0 0 26px; font-size: 15px; line-height: 1.65; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .cta { display: inline-flex; align-items: center; padding: 13px 22px; border-radius: 14px; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
+    .cta.sec { background: #e8e8ed; color: #1d1d1f; }
+    .steps { display: grid; gap: 14px; }
+    .step { background: #f5f5f7; border-radius: 16px; padding: 18px 20px; }
+    .step strong { display: block; margin-bottom: 6px; font-size: 15px; }
+    .step p { margin: 0; font-size: 14px; color: #424245; line-height: 1.6; }
+    code { background: #e8e8ed; padding: 2px 7px; border-radius: 6px; font-size: 13px; }
+    .trust { margin-top: 22px; padding: 16px 18px; border-radius: 14px; background: #fbfbfd; border: 1px solid #e5e5ea; font-size: 13px; color: #6e6e73; line-height: 1.65; }
+  </style>
+</head>
+<body>
+  <div class="wrap"><div class="card">
+    <div class="badge">● v2.0 纯本地零服务器版 · 24 小时永久可用</div>
+    <h1>有数 · 宜宾学院教务自动同步扩展</h1>
+    <p class="sub">安装一次，以后只需正常登录学校教务大厅，扩展会在浏览器本地自动读取专业、学分、全部成绩与课表，脱敏后一键写入超星「有数」官方个人数据表（电脑同步一次，手机学习通随时可查）。</p>
+    <div class="actions">
+      <a class="cta" href="./youshu-ehall-sync.zip" download="youshu-ehall-sync.zip">⬇ 一键下载扩展安装包（.zip）</a>
+      <a class="cta sec" href="https://ehall.yibinu.edu.cn/new/index.html" target="_blank" rel="noopener">打开宜宾学院教务大厅</a>
+      <a class="cta sec" href="https://robot.chaoxing.com/coze?unitId=2038&robotId=7cdeab51052049cbb641ea543edd8f57" target="_blank" rel="noopener">打开超星「有数」</a>
+    </div>
+    <div class="steps">
+      <div class="step"><strong>第 1 步：下载并解压安装包</strong><p>点击上方蓝色按钮下载 <code>youshu-ehall-sync.zip</code>，右键「全部解压缩」到本地任意文件夹。</p></div>
+      <div class="step"><strong>第 2 步：加载到 Chrome / Edge（仅首次操作 1 次）</strong><p>地址栏输入 <code>chrome://extensions/</code>（Edge 输入 <code>edge://extensions/</code>）→ 打开右上角「开发者模式」→ 点「加载已解压的扩展程序」选中解压后的文件夹。</p></div>
+      <div class="step"><strong>第 3 步：登录学校教务网，点一下按钮自动完成</strong><p>登录 <code>ehall.yibinu.edu.cn</code> → 等待 2 秒，页面右下角弹出绿色卡片 → 点「一键带回『有数』生成报告」即可自动写入超星个人库并出报告。</p></div>
+    </div>
+    <div class="trust"><strong>隐私承诺：</strong>仅申请 <code>ehall.yibinu.edu.cn</code> 与 <code>robot.chaoxing.com</code> 两个域名的本地权限，零第三方服务器，零密码留存，自动剔除姓名与学号后直接写入超星本人 UID 数据表。</div>
+  </div></div>
+</body>
+</html>
